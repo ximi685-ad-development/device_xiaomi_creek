@@ -14,6 +14,8 @@ $(call inherit-product, device/xiaomi/creek/device.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+TARGET_HAS_UDFPS := false
+
 PRODUCT_NAME := lineage_creek
 PRODUCT_DEVICE := creek
 PRODUCT_MANUFACTURER := Xiaomi
@@ -22,4 +24,4 @@ PRODUCT_MODEL := Redmi 15 4G
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
-BUILD_FINGERPRINT := Xiaomi/creek_global/creek:14/UKQ1.230917.001/V816.0.6.0.UMGIDXM:user/release-keys
+BUILD_FINGERPRINT := Xiaomi/creek_global/creek:14/UKQ1.230917.001/OS3.0.305.0.WBOMIXM:user/release-keys
