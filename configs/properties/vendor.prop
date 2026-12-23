@@ -1,3 +1,16 @@
+# Display
+ro.surface_flinger.game_default_frame_rate_override=144
+ro.surface_flinger.has_HDR_display=false
+ro.surface_flinger.has_wide_color_display=false
+ro.surface_flinger.uclamp.min=205
+ro.vendor.display.type=ips lcd
+vendor.display.disable_sdr_dimming=0
+ro.vendor.display.svi=1
+vendor.display.svi.config=1
+vendor.display.svi.config_path=/vendor/etc/SVIConfig.xml
+ro.vendor.display.sensortype=2
+debug.sf.frame_rate_multiple_threshold=144
+
 # Fingerprint
 ro.hardware.fp.sideCap=true
 persist.vendor.fingerprint.type=side

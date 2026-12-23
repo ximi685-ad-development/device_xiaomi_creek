@@ -545,6 +545,51 @@ vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
 # Camera Extensions
 system_ext/framework/camerax-vendor-extensions.jar
 
+# Display
+vendor/bin/panelcolor_bin
+vendor/bin/hw/vendor.display.color@1.0-service
+vendor/bin/ppd
+vendor/bin/qdcmss
+vendor/etc/display/advanced_sf_offsets.xml
+vendor/etc/init/qdcmss.rc
+vendor/etc/init/vendor.display.color@1.0-service.rc
+vendor/lib64/hw/gralloc.default.so
+vendor/lib64/libdisp-aba.so
+vendor/lib/libdisplayqos.so
+vendor/lib64/libdisplayqos.so
+vendor/lib/libdisplayskuutils.so
+vendor/lib64/libdisplayskuutils.so
+vendor/lib64/libdpps.so
+vendor/lib64/libgpudataproducer.so
+vendor/lib64/libhdr_tm.so
+vendor/lib64/libqseed3.so
+vendor/lib64/libqsocket.so
+vendor/lib64/libsdm-color.so
+vendor/lib64/libsdm-colormgr-algo.so
+vendor/lib64/libsdm-disp-vndapis.so
+vendor/lib64/libsdmextension.so
+-vendor/lib64/libtinyxml.so
+vendor/lib64/libtinyxml2_1.so
+vendor/lib64/qti.video.utils.videobufferlayout.so
+system_ext/lib64/vendor.display.color@1.0.so
+system_ext/lib64/vendor.display.color@1.1.so
+system_ext/lib64/vendor.display.color@1.2.so
+system_ext/lib64/vendor.display.color@1.3.so
+system_ext/lib64/vendor.display.postproc@1.0.so
+system_ext/lib64/vendor.qti.hardware.qdutils_disp@1.0.so
+vendor/lib64/vendor.display.color@1.0.so
+vendor/lib64/vendor.display.color@1.1.so
+vendor/lib64/vendor.display.color@1.2.so
+vendor/lib64/vendor.display.color@1.3.so
+vendor/lib64/vendor.display.color@1.4.so
+vendor/lib64/vendor.display.color@1.5.so
+vendor/lib64/vendor.display.postproc@1.0.so
+vendor/lib64/vendor.qti.hardware.qdutils_disp@1.0.so
+vendor/etc/SVIConfig.xml
+product/etc/permissions/com.qti.snapdragon.sdk.display.xml
+product/framework/com.qti.snapdragon.sdk.display.jar
+vendor/lib64/libsnapdragoncolor.so
+
 # Display Calibrations
 vendor/etc/mdss_dsi_panel_o19a_42_02_0a_fhd_video_mi.xml
 vendor/etc/mdss_dsi_panel_o19a_43_10_0b_fhd_video_mi.xml
@@ -554,6 +599,16 @@ vendor/etc/qdcm_calib_data_o19a_43_10_0b_video_mode_fhd_dsi_panel.xml
 # Display configuration
 product/etc/displayconfig/display_id_4630946387282449025.xml
 product/etc/displayconfig/display_id_4630946427073658497.xml
+
+# Displayfeature
+vendor/bin/displayfeature
+vendor/bin/hw/vendor.xiaomi.hardware.displayfeature@1.0-service
+vendor/etc/init/vendor.xiaomi.hardware.displayfeature@1.0-service.rc
+vendor/lib64/hw/displayfeature.default.so
+vendor/lib64/hw/vendor.xiaomi.hardware.displayfeature@1.0-impl.so
+vendor/lib64/libdisplayfeature.so
+vendor/lib64/libdisplayfeatureservice.so
+vendor/lib64/vendor.xiaomi.hardware.displayfeature@1.0.so
 
 # Fingerprint
 vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service

@@ -1,0 +1,9 @@
+# Display SVI
+service svi_on /vendor/bin/ppd "svi:on"
+    class main
+    group root system
+    oneshot
+    disabled
+
+on property:ro.vendor.display.svi=1 && property:sys.boot_completed=1
+    start svi_on

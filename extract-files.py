@@ -4,14 +4,31 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+from extract_utils.file import File
+from extract_utils.fixups_blob import (
+    BlobFixupCtx,
+    blob_fixup,
+    blob_fixups_user_type,
+)
+
 from extract_utils.main import (
     ExtractUtils,
     ExtractUtilsModule,
 )
 
+
+blob_fixups: blob_fixups_user_type = {
+    'vendor/lib64/hw/displayfeature.default.so': blob_fixup()
+        .replace_needed('libstagefright_foundation.so', 'libstagefright_foundation-v33.so'),
+
+    'vendor/lib64/libdpps.so': blob_fixup()
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
+}
+
 module = ExtractUtilsModule(
     'creek',
     'xiaomi',
+    blob_fixups=blob_fixups,
     check_elf=False,
 )
 
