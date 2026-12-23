@@ -15,6 +15,9 @@ KERNEL_PATH := $(DEVICE_PATH)-kernel
 
 # Display
 TARGET_SCREEN_DENSITY := 420
+TARGET_HAS_HDR_DISPLAY := false
+TARGET_HAS_WIDE_COLOR_DISPLAY := false
+TARGET_USES_VULKAN := false
 
 # Init
 TARGET_RECOVERY_DEVICE_MODULES := init_creek
@@ -67,3 +70,7 @@ BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNE
 
 # Properties
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/configs/properties/vendor.prop
+
+# Sepolicy
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/private

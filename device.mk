@@ -21,6 +21,9 @@ PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 TARGET_SCREEN_HEIGHT := 2340
 TARGET_SCREEN_WIDTH := 1080
 
+# Display
+$(call soong_config_set,qtidisplay,gralloc_handle_has_reserved_size,true)
+
 # Fingerprint
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint-V2-ndk.vendor \
@@ -55,6 +58,9 @@ PRODUCT_PACKAGES += \
 
 # Init
 $(call soong_config_set,libinit,vendor_init_lib,//$(LOCAL_PATH):init_creek)
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/rootdir/etc/init.creek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.creek.rc
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
