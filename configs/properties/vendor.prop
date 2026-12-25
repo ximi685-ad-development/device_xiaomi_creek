@@ -17,4 +17,7 @@ persist.vendor.fingerprint.type=side
 persist.vendor.fingerprint.sensor_location=1080|980|115|local:4630946914797301377,1080|980|115|local:4630946444529356673
 
 # WLAN
+ro.hardware.wlan.dbs=0
+ro.hardware.wlan.mimo=0
+ro.hardware.wlan.vendor=qcom
 ro.hardware.wlan.chip=wcn3950
