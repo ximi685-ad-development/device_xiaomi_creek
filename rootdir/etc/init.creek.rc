@@ -1,3 +1,8 @@
+# For the NFC (Creek)
+on post-fs && property:ro.boot.hwname=creek
+    setprop ro.vendor.se.type HCE,UICC
+    setprop ro.nfc.port I2C
+
 # Display SVI
 service svi_on /vendor/bin/ppd "svi:on"
     class main
