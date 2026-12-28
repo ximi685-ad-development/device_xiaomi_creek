@@ -913,3 +913,6 @@ odm/etc/thermal-cclassvideo.conf
 odm/etc/thermal-cgame.conf
 odm/etc/thermal-huanji.conf
 odm/etc/thermal-livestream.conf
+
+# Wifi
+vendor/bin/cnss-daemon
