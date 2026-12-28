@@ -53,22 +53,20 @@ vendor/lib64/rfsa/adsp/libsns_low_lat_stream_skel.so
 
 # Audio
 -vendor/lib64/libar-gsl.so
+-vendor/lib/libar-pal.so
 -vendor/lib64/libar-pal.so
 vendor/lib64/libhidltransport.so
-vendor/lib64/liblx-osal.so
+-vendor/lib64/liblx-osal.so
 -vendor/lib64/vendor.qti.hardware.pal@1.0-impl.so
 system_ext/etc/permissions/audiosphere.xml
 system_ext/framework/audiosphere.jar
 vendor/lib64/hw/audio.primary.bengal.so
-vendor/etc/init/android.hardware.audio.service_64.rc
-vendor/bin/hw/android.hardware.audio.service_64
 vendor/lib64/libadm.so
 vendor/lib64/libalsautils.so
 vendor/lib64/libar-acdb.so
 vendor/lib64/libar-gpr.so
 vendor/lib64/libats.so
 vendor/lib64/libaudio_log_utils.so
-vendor/lib64/libhfp_pal.so
 vendor/lib64/liblx-ar_util.so
 vendor/lib64/libmcs.so
 vendor/lib64/libpalclient.so
@@ -295,6 +293,7 @@ system/lib/libpiex.so:vendor/lib/libpiex.so
 system/lib64/libpiex.so
 system/lib64/libpiex.so:vendor/lib64/libpiex.so
 vendor/lib64/libc++_shared.so
+vendor/lib64/android.hardware.camera.provider@2.4-legacy.so
 
 # Camera configs
 odm/etc/camera/cameraopt.json
@@ -647,7 +646,7 @@ vendor/lib64/vendor.xiaomi.hardware.displayfeature@1.0.so
 vendor/bin/hw/vendor.silead.hardware.fingerprintext@1.0-service
 vendor/etc/init/vendor.silead.hardware.fingerprintext@1.0-service.rc
 vendor/etc/permissions/android.hardware.biometrics.face.xml
--vendor/etc/vintf/manifest/android.hardware.biometrics.fingerprint@2.1-service.xml
+vendor/etc/vintf/manifest/android.hardware.biometrics.fingerprint@2.1-service.xml
 vendor/lib64/android.hardware.biometrics.common-V2-ndk.so
 vendor/lib64/android.hardware.biometrics.face-V2-ndk.so
 vendor/lib64/android.hardware.biometrics.fingerprint-V2-ndk.so
@@ -759,8 +758,7 @@ vendor/firmware/sipa.bin
 vendor/etc/microphone_characteristics.xml
 
 # Media
-vendor/etc/vintf/manifest/c2_manifest_vendor_audio.xml
-vendor/etc/vintf/manifest/c2_manifest_vendor_creek.xml:vendor/etc/vintf/manifest/c2_manifest_vendor.xml
+vendor/lib64/libvideotxr.so
 
 # NFC (NXP SN220 controller)
 vendor/bin/hw/android.hardware.nfc-service.nxp
