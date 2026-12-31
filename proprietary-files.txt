@@ -52,6 +52,7 @@ vendor/lib64/rfsa/adsp/libsns_device_mode_skel.so
 vendor/lib64/rfsa/adsp/libsns_low_lat_stream_skel.so
 
 # Audio
+-vendor/lib/libar-pal.so
 -vendor/lib64/libar-gsl.so
 -vendor/lib/libar-pal.so
 -vendor/lib64/libar-pal.so
